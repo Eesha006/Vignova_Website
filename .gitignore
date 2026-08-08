@@ -4,3 +4,4 @@ application.properties
 .idea/
 *.iml
 .DS_Store
+README.md
